@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            background-image: url("tab1");
+            background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+           
+        }
+
+         .logo-container {
+    position: absolute;
+    top:0px;
+    left: 20px;
+    width:220px;
+    height:220px;
+        }
+
+.logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+        header{
+            color:white;
+            background-color:darkgreen;
+            padding: 1px;
+            text-align: center;
+            font-size: 30px;
+           
+        }
+
+        nav{
+            background-color: orange;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a{
+            text-decoration: none;
+            color:white;
+            padding: 15px 25px;
+            font-size: 18px;
+        }
+
+        .reservation-box {
+            background: white;
+            margin:50px 50px;
+            width: 600px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 18px;
+        }
+
+        .input-group {
+            width: 50%;
+            padding: 12px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid black;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #22e63c;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background:orange;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: black
+        }
+
+        @media (max-width: 600px) {
+            .reservation-box {
+                width: 95%;
+                padding: 20px;
+            }
+
+            .form-row {
+                flex-direction: column;
+            }
+
+            .input-group {
+                width: 100%;
+            }
+        }
+
+        a{
+            text-align: center;
+        }
+
+         .home button{
+            background-color: green;
+            color: white;
+            width:85px;
+            height:45px;
+            border:none;
+            border-radius: 10px;
+            box-shadow:2px 2px 5px black;
+            display: block;
+            margin:0 300px;
+        }
+
+       .home button:hover{
+            background-color:darkorange;
+        }
+   
+
+
+       .home button a{
+            text-decoration: none;
+            color:white;
+            font-size: 15px;
+            font-weight: bold;
+        }
+    
+</style>
+<body>
+     <header>  <h1> Food Spot</h1></header>
+     <div class="logo-container">
+        <img src="Food Spot Chef Hat Logo.png" class="logo">
+    </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="card.html">Menu</a>
+    <a href="Contactus.html">Contact</a>
+    <a href="Reservation.html">Reservation</a>
+  </nav>
+    <div class="reservation-box">
+        <h2>Reservation Table</h2>
+        <form>
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Name</label>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+                <div class="input-group">
+                    <label>Mobile No</label>
+                    <input type="number" placeholder="Enter your mobile no">
+                </div></div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Reservation Date</label>
+                        <input type="date">
+                    </div>
+                <div class="input-group">
+                        <label>Reservation Time</label>
+                        <input type="time">
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Number of Guests</label>
+                        <select>
+                            <option>Select Guests</option>
+                            <option>1 Person</option>
+                            <option>2 Persons</option>
+                            <option>3 Persons </option>
+                            <option>4 Persons</option>
+                            <option>5 Persons</option>
+                            <option>6 Persons</option>
+
+
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Number of Tables</label>
+                        <select>
+                            <option>Select Tables</option>
+                            <option>1 Table</option>
+                            <option>2 Table</option>
+                            <option>3 Table </option>
+                            <option>4 Table</option>
+                            
+
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit">Reserve Table</button>
+        </form>
+       
+
+    </div>
+    <div class="home">
+     <button class="center"> <a href="index.html">Home</a></button></div>
+</body>
+</html>

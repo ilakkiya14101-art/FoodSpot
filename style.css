@@ -1,0 +1,503 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf8f3;
+    color: #29251f;
+}
+
+/* NAVBAR */
+
+.navbar {
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #171717;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span, footer span {
+    color: #d5a84b;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d5a84b;
+}
+
+.nav-btn {
+    background: #d5a84b;
+    color: #171717;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg,
+    rgba(0,0,0,.85),
+    rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #bd8e32;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d5a84b;
+}
+
+.hero-text {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main-btn,
+.outline-btn {
+    display: inline-block;
+    padding: 14px 23px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.main-btn {
+    background: #d5a84b;
+    color: #171717;
+}
+
+.main-btn:hover {
+    background: white;
+}
+
+.outline-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.outline-btn:hover {
+    background: white;
+    color: #171717;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    padding: 90px 15%;
+    text-align: center;
+    background: #faf8f3;
+}
+
+.welcome h2,
+.home-menu h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.welcome > p:not(.tagline) {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.9;
+    color: #777;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #b78a32;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* FOOD CARDS */
+
+.home-menu {
+    padding: 80px 8%;
+    text-align: center;
+    background: #f1ece2;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.food-card {
+    background: white;
+    padding: 15px;
+    text-align: left;
+    border-radius: 8px;
+    transition: .3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.food-card h3 {
+    margin: 18px 0 8px;
+}
+
+.food-card p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.food-card strong {
+    color: #bd8e32;
+    font-size: 19px;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    background: linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.75)
+    ),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+    center/cover;
+
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.page-banner p {
+    color: #d5a84b;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.page-banner h1 {
+    font-size: 45px;
+    margin-top: 15px;
+}
+
+/* ABOUT */
+
+.about-layout {
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-layout img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-layout h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about-layout p:not(.tagline) {
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* RESERVATION */
+
+.reservation-area {
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.reservation-info h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.reservation-info p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.reservation-info img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.booking {
+    background: white;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.booking h2 {
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.booking label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    outline: none;
+}
+
+.booking input:focus,
+.booking select:focus,
+.booking textarea:focus {
+    border-color: #bd8e32;
+}
+
+.booking textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form-row div {
+    min-width: 0;
+}
+
+.form-row input {
+    margin-top: 10px;
+}
+
+.booking button {
+    background: #bd8e32;
+    border: none;
+    padding: 15px;
+    color: #171717;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.booking button:hover {
+    background: #171717;
+    color: white;
+}
+
+/* CONTACT */
+
+.contact-area {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info {
+    background: #201e1b;
+    color: white;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.contact-info h2 {
+    color: #d5a84b;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    margin: 25px 0;
+    color: #ddd;
+}
+
+/* BOOKING BANNER */
+
+.booking-banner {
+    background: #201e1b;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.booking-banner h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.booking-banner p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: white;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #aaa;
+    margin: 10px 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-layout,
+    .reservation-area,
+    .contact-area {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 40px 7%;
+    }
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+    .welcome h2,
+    .home-menu h2 {
+        font-size: 27px;
+    }
+
+    .about-layout,
+    .reservation-area,
+    .contact-area {
+        padding: 50px 6%;
+    }
+
+    .booking {
+        padding: 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
